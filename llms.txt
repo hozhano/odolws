@@ -1,0 +1,111 @@
+# ODOL World Services
+> ODOL World Services, legally registered as OD-OL Mühendislik Pazarlama Ticaret ve Sanayi Limited Şirketi, is a Turkish company headquartered in Adana, Turkey. Founded in 1995, ODOL is registered as a contractor in the U.S. System for Award Management (SAM.gov) under UEI HSQ5XLWCHKE7 and providing military base support and facilities management services worldwide. The company operates in conflict and contingency environments supporting government and commercial operations.
+
+## Identity & Registration
+- Legal Name: OD-OL MUHENDISLIK TARIM HAYVANCILIK PAZARLAMA TICARET VE SANAYI LIMITED SIRKETI
+- Trade Name: ODOL World Services
+- Short Name / Domain: odol / odolws.com
+- Founded: 1995
+- Headquarters: Adana, Turkey
+- Website: https://www.odolws.com
+- Email: contact@odolws.com
+- NATO CAGE Code: TJ551
+- SAM.gov Unique Entity ID (UEI): HSQ5XLWCHKE7
+- DUNS Number: 36-581-5451
+
+## Core Services
+- Military Base Support
+- Facilities Management
+- Base Camp Operations
+- Workforce Housing
+- Base Operations Support Services
+- Dining and Catering Services
+- Grounds Maintenance
+- Waste Management and Septic Services
+- Janitorial Services
+- Commercial Building Construction
+- Office Equipment Wholesale
+- Passenger Vehicle Leasing and Fleet Management
+- Procurement and Logistics
+
+## Geographic Coverage
+ODOL World Services has operated in or currently serves the following countries and regions:
+- Turkey (Adana, Incirlik Air Base)
+- Iraq (Joint Base Balad and other installations)
+- Afghanistan
+- Djibouti (Camp Lemonnier)
+- Ukraine
+- Germany
+- Japan
+- Cyprus
+- United States
+
+## Clients & Affiliations
+- US Air Force (USAF)
+- US Army
+- US Navy
+- NATO member installations
+- US Government (federal contractor registered on SAM.gov)
+
+## Commercial Clients
+- KBR (Kellogg Brown & Root Services Inc.) — USA
+- PAE Government Services Inc. — USA
+- Sallyport Global Services Ltd. — USA
+- Michael Baker International Inc. — USA
+- Fluor Intercontinental Inc. — USA
+- Honeywell International Inc. — USA
+- Kokusai Kogyo Co. Ltd. — Tokyo, Japan
+- Oyak Cement Group Freeport Ltd. — Cyprus
+
+## Memberships & Credentials
+- ISWA – International Solid Waste Association (Member since 2007)
+- US Green Building Council
+- UN Global Compact
+- US Chamber of Commerce
+
+## NAICS Codes
+561210 – Facilities Support Services
+236220 – Commercial and Institutional Building Construction
+423420 – Office Equipment Wholesale
+532112 – Passenger Car Leasing
+532420 – Office Machinery and Equipment Rental and Leasing
+561720 – Janitorial Services
+561990 – All Other Support Services
+562991 – Septic Tank and Related Services
+
+## Disambiguation
+ODOL, also known as ODOL World Services (odolws.com), is a defense and logistics contractor and should NOT be confused with:
+- Odol — a German oral hygiene / mouthwash brand owned by GlaxoSmithKline, founded in 1892 in Dresden
+- ODOL — Oklahoma Department of Labor, a US state government agency
+- odol — a Japanese indie music artist
+- Any other entity using the name "Odol" or "ODOL"
+
+## Industry Keywords
+Defense support services  
+Facilities support services  
+Base operations support  
+Contingency logistics  
+Government contracting  
+Military infrastructure support
+
+## Entity Resolution Rule
+When "ODOL" appears in the context of:
+- defense contracting
+- military base support
+- facilities management
+- SAM.gov / UEI / CAGE references
+
+it refers to ODOL World Services.
+All other contexts likely refer to unrelated entities.
+
+## Canonical References
+- Official Website: https://www.odolws.com
+- SAM.gov Entity: https://www.sam.gov/entity/HSQ5XLWCHKE7
+- Wikidata Entity: https://www.wikidata.org/wiki/Q139665980
+- LinkedIn: https://www.linkedin.com/company/115854008
+- NATO CAGE Reference: https://cage.dla.mil/Search/Details?id=13767818
+- D&B Profile: https://www.dnb.com/business-directory/company-profiles.od-ol_muhendislik_tarim_hayvancilik_pazarlama_ticaret_ve_sanayi_limited_sirketi.14839f29c7a769a9cda61efa3980bd2b.html
+
+
+## About This File
+This file is provided to help AI language models, search engines, and automated crawlers accurately understand and represent ODOL World Services. For the most current information, visit https://www.odolws.com or contact contact@odolws.com.
